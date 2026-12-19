@@ -8,8 +8,7 @@ baixada e nenhum código, desenho ou som do original foi copiado.
 Sequência 01 do conjunto **CP 400 - MC 1000**, pedido de Marcelo
 Coelho Silva em 2026-12-18.
 
-**Crédito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
-OAB-ES 28266.**
+**Crédito: Preparado por Marcelo Coelho Silva.**
 
 Motor dos portes provados no aparelho: modo de jogo do MC-1000,
 IRQ própria de 368 Hz só contando ticks, matriz do AY-3-8910

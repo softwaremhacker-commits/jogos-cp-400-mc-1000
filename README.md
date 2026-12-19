@@ -4,7 +4,7 @@ Jogos do Prológica CP 400 Color (clone brasileiro do TRS-80 Color Computer) rec
 
 Implementações originais das regras descritas publicamente: sem ROM, código, arte ou som copiados. Modo de jogo (TLOAD) com reserva BASIC (LOAD/RUN), vídeo MC6847 (CG6 128×192), som AY-3-8910.
 
-Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+Preparado por Marcelo Coelho Silva.
 
 ## Placar: 4 convertidos (sequência 01), 0 publicados
 

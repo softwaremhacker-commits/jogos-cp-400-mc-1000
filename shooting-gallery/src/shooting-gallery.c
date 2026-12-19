@@ -42,8 +42,7 @@ extern int control_joystick_mode;
    (+4 balas). Balas limitadas, diminuindo 2 por rodada ate 26;
    limpar tudo da bonus de 30 por bala restante e o urso de bonus
    (100 por acerto, inverte e acelera). Original, sem ROM/copia.
-   Sequencia 01 "CP 400 - MC 1000". Credito: Dr. Marcelo Coelho
-   Silva, OAB-ES 28266. CG6 CSS=0. */
+   Sequencia 01 "CP 400 - MC 1000". Credito: Marcelo Coelho Silva. CG6 CSS=0. */
 #define HUD_H 14
 #define ROWS 5
 #define PER_ROW 6

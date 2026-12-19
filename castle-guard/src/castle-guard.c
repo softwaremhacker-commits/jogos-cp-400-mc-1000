@@ -42,7 +42,7 @@ extern int control_joystick_mode;
    castelo rival. Aqui 1 jogador contra o computador (o original
    tambem tinha 2 jogadores e demo). Implementacao original, sem
    ROM/codigo/arte copiados. Sequencia 01 "CP 400 - MC 1000".
-   Credito: Dr. Marcelo Coelho Silva, OAB-ES 28266. CG6 CSS=0. */
+   Credito: Marcelo Coelho Silva. CG6 CSS=0. */
 #define HUD_H 14
 #define FIELD_T 18
 #define FIELD_B 188

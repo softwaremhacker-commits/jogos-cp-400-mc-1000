@@ -41,7 +41,7 @@ extern int control_joystick_mode;
    puxada para baixo e a raquete tambem sobe/desce para encontra-la
    e bater forte. Implementacao original: nenhum codigo, desenho
    ou som copiado, nenhuma ROM baixada. Sequencia 01 do conjunto
-   "CP 400 - MC 1000". Credito: Dr. Marcelo Coelho Silva, OAB-ES 28266.
+   "CP 400 - MC 1000". Credito: Marcelo Coelho Silva.
    Video CG6 128x192 (mesmo MC6847 do CP 400), CSS=0. */
 #define HUD_H 14
 #define WALL_L 4

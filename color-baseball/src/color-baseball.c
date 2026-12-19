@@ -42,8 +42,7 @@ extern int control_joystick_mode;
    computador, voce arremessa na parte alta e rebate na baixa
    (sem nomes/medias editaveis nem 2 jogadores). Implementacao
    original, sem ROM/codigo/arte copiados. Sequencia 01
-   "CP 400 - MC 1000". Credito: Dr. Marcelo Coelho Silva,
-   OAB-ES 28266. CG6 CSS=0 (verde do campo, amarelo da terra). */
+   "CP 400 - MC 1000". Credito: Marcelo Coelho Silva. CG6 CSS=0 (verde do campo, amarelo da terra). */
 #define HUD_H 22
 int inning, half_inning, outs, strikes, balls_count, bases_mask;
 int score_cpu, game_state, pitch_x, pitch_y, last_result;
