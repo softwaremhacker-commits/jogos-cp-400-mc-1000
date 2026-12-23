@@ -6,7 +6,7 @@ Implementações originais das regras descritas publicamente: sem ROM, código, 
 
 Preparado por Marcelo Coelho Silva.
 
-## Placar: 4 convertidos (sequência 01), 0 publicados
+## Placar: 4 convertidos e publicados (sequência 01, Release v1.0)
 
 - **Bustout** — pasta `bustout/`
 - **Castle Guard** — pasta `castle-guard/`
